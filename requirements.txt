@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+openai
+python-dotenv
+langchain
+openpyxl
+google-generativeai
+groq
